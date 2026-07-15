@@ -1,0 +1,41 @@
+student_id,student_name,department,level,session,semester,course_code,course_title,credit_unit,ca_score,exam_score
+RES/2020/CSC/001,Amina Bello,Computer Science,300,2023/2024,First Semester,CSC 301,Database Systems,3,37,43
+RES/2021/MTH/002,John Mohammed,Mathematics,400,2023/2024,Second Semester,CSC 303,Data Structures,3,24,39
+RES/2022/EEE/003,Zainab Eze,Electrical Engineering,200,2023/2024,Second Semester,MTH 201,Linear Algebra,2,37,42
+RES/2023/BUS/004,Ibrahim Ibrahim,Business Administration,400,2023/2024,Second Semester,EEE 202,Circuit Theory,3,18,31
+RES/2024/CSC/005,Mary Danjuma,Computer Science,300,2024/2025,Second Semester,BUS 210,Principles of Management,2,15,48
+RES/2020/MTH/006,Chinedu Bello,Mathematics,400,2023/2024,First Semester,CSC 305,Operating Systems,3,27,33
+RES/2021/EEE/007,Fatima Mohammed,Electrical Engineering,400,2023/2024,First Semester,MTH 301,Statistics for Scientists,2,20,49
+RES/2022/BUS/008,Tunde Eze,Business Administration,100,2024/2025,First Semester,EEE 302,Signals and Systems,3,28,52
+RES/2023/CSC/009,Grace Ibrahim,Computer Science,300,2023/2024,Second Semester,CSC 301,Database Systems,3,23,34
+RES/2024/MTH/010,Samuel Danjuma,Mathematics,200,2023/2024,First Semester,CSC 303,Data Structures,3,22,20
+RES/2020/EEE/011,Amina Bello,Electrical Engineering,100,2024/2025,First Semester,MTH 201,Linear Algebra,2,27,36
+RES/2021/BUS/012,John Mohammed,Business Administration,200,2024/2025,First Semester,EEE 202,Circuit Theory,3,32,44
+RES/2022/CSC/013,Zainab Eze,Computer Science,200,2023/2024,First Semester,BUS 210,Principles of Management,2,25,28
+RES/2023/MTH/014,Ibrahim Ibrahim,Mathematics,300,2024/2025,Second Semester,CSC 305,Operating Systems,3,12,53
+RES/2024/EEE/015,Mary Danjuma,Electrical Engineering,200,2023/2024,Second Semester,MTH 301,Statistics for Scientists,2,30,52
+RES/2020/BUS/016,Chinedu Bello,Business Administration,100,2023/2024,First Semester,EEE 302,Signals and Systems,3,36,26
+RES/2021/CSC/017,Fatima Mohammed,Computer Science,200,2023/2024,First Semester,CSC 301,Database Systems,3,34,50
+RES/2022/MTH/018,Tunde Eze,Mathematics,400,2023/2024,Second Semester,CSC 303,Data Structures,3,37,32
+RES/2023/EEE/019,Grace Ibrahim,Electrical Engineering,200,2024/2025,First Semester,MTH 201,Linear Algebra,2,38,39
+RES/2024/BUS/020,Samuel Danjuma,Business Administration,400,2023/2024,Second Semester,EEE 202,Circuit Theory,3,15,25
+RES/2020/CSC/021,Amina Bello,Computer Science,200,2024/2025,First Semester,BUS 210,Principles of Management,2,17,42
+RES/2021/MTH/022,John Mohammed,Mathematics,100,2023/2024,Second Semester,CSC 305,Operating Systems,3,33,56
+RES/2022/EEE/023,Zainab Eze,Electrical Engineering,100,2023/2024,First Semester,MTH 301,Statistics for Scientists,2,34,46
+RES/2023/BUS/024,Ibrahim Ibrahim,Business Administration,300,2024/2025,Second Semester,EEE 302,Signals and Systems,3,28,20
+RES/2024/CSC/025,Mary Danjuma,Computer Science,400,2023/2024,Second Semester,CSC 301,Database Systems,3,40,28
+RES/2020/MTH/026,Chinedu Bello,Mathematics,200,2023/2024,Second Semester,CSC 303,Data Structures,3,35,53
+RES/2021/EEE/027,Fatima Mohammed,Electrical Engineering,300,2024/2025,First Semester,MTH 201,Linear Algebra,2,25,45
+RES/2022/BUS/028,Tunde Eze,Business Administration,100,2023/2024,Second Semester,EEE 202,Circuit Theory,3,15,56
+RES/2023/CSC/029,Grace Ibrahim,Computer Science,300,2024/2025,Second Semester,BUS 210,Principles of Management,2,35,20
+RES/2024/MTH/030,Samuel Danjuma,Mathematics,400,2024/2025,First Semester,CSC 305,Operating Systems,3,27,27
+RES/2020/EEE/031,Amina Bello,Electrical Engineering,100,2024/2025,Second Semester,MTH 301,Statistics for Scientists,2,23,50
+RES/2021/BUS/032,John Mohammed,Business Administration,200,2023/2024,Second Semester,EEE 302,Signals and Systems,3,11,31
+RES/2022/CSC/033,Zainab Eze,Computer Science,200,2024/2025,First Semester,CSC 301,Database Systems,3,36,54
+RES/2023/MTH/034,Ibrahim Ibrahim,Mathematics,100,2024/2025,First Semester,CSC 303,Data Structures,3,28,19
+RES/2024/EEE/035,Mary Danjuma,Electrical Engineering,200,2023/2024,First Semester,MTH 201,Linear Algebra,2,30,37
+RES/2020/BUS/036,Chinedu Bello,Business Administration,100,2024/2025,First Semester,EEE 202,Circuit Theory,3,28,45
+RES/2021/CSC/037,Fatima Mohammed,Computer Science,200,2023/2024,First Semester,BUS 210,Principles of Management,2,26,43
+RES/2022/MTH/038,Tunde Eze,Mathematics,400,2023/2024,First Semester,CSC 305,Operating Systems,3,28,32
+RES/2023/EEE/039,Grace Ibrahim,Electrical Engineering,300,2024/2025,First Semester,MTH 301,Statistics for Scientists,2,25,57
+RES/2024/BUS/040,Samuel Danjuma,Business Administration,100,2024/2025,First Semester,EEE 302,Signals and Systems,3,17,54
